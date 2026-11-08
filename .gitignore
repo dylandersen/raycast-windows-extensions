@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Raycast and build output
+dist/
+raycast-env.d.ts
+*.tsbuildinfo
+.turbo/
+coverage/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archives
+*.tar.gz
+*.zip
+
+# Editors, macOS and Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
