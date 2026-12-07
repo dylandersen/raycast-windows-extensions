@@ -51,9 +51,7 @@ export function useCollectionSearch(profile: string, query?: string): SearchResu
   }
 
   return {
-    data: data
-      ?.map((d) => ({ ...d, url: extractCollectionUrl(d.url) }))
-      .filter((d) => d.url.length > 0),
+    data: data?.map((d) => ({ ...d, url: extractCollectionUrl(d.url) })).filter((d) => d.url.length > 0),
     isLoading,
     errorView: permissionView,
     revalidate,

@@ -91,7 +91,7 @@ function DownloadListItem({ entry, profile }: { entry: DownloadEntry; profile: s
               <Action.CopyToClipboard
                 title="Copy Download URL"
                 content={entry.sourceUrl}
-                shortcut={{ modifiers: ["ctrl", "shift"], key: "c" }}
+                shortcut={Keyboard.Shortcut.Common.Copy}
               />
             ) : null}
           </ActionPanel.Section>

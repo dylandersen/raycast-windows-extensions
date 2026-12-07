@@ -4,7 +4,7 @@
   "title": "Re-Edge",
   "description": "Power-user control for Microsoft Edge on Windows: search and jump to tabs (even in minimized windows), mute playing audio, close duplicates, browse recently closed tabs, downloads, history, bookmarks, collections, and workspaces.",
   "icon": "re-edge.png",
-  "author": "dylandersen",
+  "author": "dylan_andersen",
   "categories": [
     "Applications",
     "Productivity",
@@ -293,8 +293,11 @@
     "@raycast/utils": "^2.3.3"
   },
   "devDependencies": {
+    "@raycast/eslint-config": "^2.0.4",
     "@types/node": "26.6.5",
     "@types/react": "19.3.0",
+    "eslint": "^9.22.0",
+    "prettier": "^3.5.3",
     "typescript": "^5.8.2"
   },
   "scripts": {

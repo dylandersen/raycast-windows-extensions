@@ -4,11 +4,11 @@
 
 Your minimized Edge window, back from the deep — now a full Microsoft Edge power suite on Windows.
 
-![Illustration: picking a tab brings a minimized Edge window back from the Windows taskbar](../../docs/images/re-edge.png)
+![Illustration: picking a tab brings a minimized Edge window back from the Windows taskbar](media/re-edge.png)
 
 A Windows-native Raycast extension for Microsoft Edge (originally inspired by the [community Microsoft Edge extension](https://github.com/raycast/extensions/tree/main/extensions/microsoft-edge) by KartikKumarSahoo and contributors under the [MIT license](LICENSE)). Search open tabs, restore minimized windows straight to the tab you picked, silence noisy audio tabs, close duplicates, reopen closed tabs, open recent downloads, and browse history, bookmarks, collections, and workspaces.
 
-![Illustration: 14 Edge commands including Mute Audio, Close Duplicates, Downloads and Closed Tabs, and Copy Markdown](../../docs/images/re-edge-features.png)
+![Illustration: 14 Edge commands including Mute Audio, Close Duplicates, Downloads and Closed Tabs, and Copy Markdown](media/re-edge-features.png)
 
 <p>
   <img src="metadata/re-edge-1.png" alt="Search Tabs with Playing Audio and Minimized windows" width="49%">

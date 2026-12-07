@@ -33,12 +33,7 @@ function HistoryItem({
   );
 }
 
-function TabListItem(props: {
-  tab: Tab;
-  allTabs?: Tab[];
-  onTabClosed?: (tab: Tab) => void;
-  onRefresh?: () => void;
-}) {
+function TabListItem(props: { tab: Tab; allTabs?: Tab[]; onTabClosed?: (tab: Tab) => void; onRefresh?: () => void }) {
   const { tab } = props;
   const accessories: List.Item.Accessory[] = [];
 

@@ -116,7 +116,10 @@ function TabListItemActions({
       onRefresh?.();
       await showToast({
         style: Toast.Style.Success,
-        title: res.mutedCount > 0 ? `Muted ${res.mutedCount} playing ${res.mutedCount === 1 ? "tab" : "tabs"}` : "No tabs playing audio",
+        title:
+          res.mutedCount > 0
+            ? `Muted ${res.mutedCount} playing ${res.mutedCount === 1 ? "tab" : "tabs"}`
+            : "No tabs playing audio",
       });
     } catch (err) {
       await showToast({
@@ -189,7 +192,7 @@ function TabListItemActions({
           <Action.CopyToClipboard
             title="Copy as Markdown"
             content={tab.markdownLink()}
-            shortcut={{ modifiers: ["ctrl", "shift"], key: "c" }}
+            shortcut={Keyboard.Shortcut.Common.Copy}
           />
         ) : null}
         {tab.url ? (
@@ -215,9 +218,7 @@ function TabListItemActions({
       <ActionPanel.Section title="All Tabs">
         <Action title="Copy All Open Tabs as Markdown" icon={Icon.Document} onAction={handleCopyAllMarkdown} />
         <Action title="Copy All Open Tab URLs" icon={Icon.Link} onAction={handleCopyAllUrls} />
-        {anyPlaying ? (
-          <Action title="Mute All Playing Tabs" icon={Icon.SpeakerOff} onAction={handleMuteAll} />
-        ) : null}
+        {anyPlaying ? <Action title="Mute All Playing Tabs" icon={Icon.SpeakerOff} onAction={handleMuteAll} /> : null}
         <Action
           title="Close Duplicate Tabs"
           icon={Icon.Trash}
@@ -293,7 +294,7 @@ function HistoryItemActions({
         <Action.CopyToClipboard
           title="Copy as Markdown"
           content={formatMarkdownLink(title, url)}
-          shortcut={{ modifiers: ["ctrl", "shift"], key: "c" }}
+          shortcut={Keyboard.Shortcut.Common.Copy}
         />
       </ActionPanel.Section>
     </ActionPanel>

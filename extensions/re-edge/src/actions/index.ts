@@ -331,19 +331,7 @@ export async function getOpenTabs(): Promise<Tab[]> {
 
   return draftTabs.map(
     (t) =>
-      new Tab(
-        t.title,
-        t.url,
-        "",
-        t.winIdx,
-        t.tabIndex,
-        t.hwnd,
-        t.rawTitle,
-        t.minimized,
-        t.selected,
-        t.audio,
-        t.pinned,
-      ),
+      new Tab(t.title, t.url, "", t.winIdx, t.tabIndex, t.hwnd, t.rawTitle, t.minimized, t.selected, t.audio, t.pinned),
   );
 }
 
