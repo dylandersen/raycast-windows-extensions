@@ -77,18 +77,18 @@ See [extensions/re-edge](extensions/re-edge) for all 14 commands, keyboard short
 
 ## Try one
 
-You'll need Windows 10 or 11, [Raycast for Windows](https://www.raycast.com), and Node 22 or newer.
+You'll need Windows 10 or 11, [Raycast for Windows](https://www.raycast.com), and Node 22 or newer (plus Rust if you're building Re-Edge from source).
 
 ```powershell
 git clone https://github.com/dylandersen/raycast-windows-extensions.git
-cd raycast-windows-extensions/extensions/showtime   # or extensions/re-edge
+cd raycast-windows-extensions/extensions/re-edge   # or extensions/showtime
 npm install
 npm run dev
 ```
 
 Raycast imports it automatically. Press `Ctrl+C` once it's built, and it stays installed. Add a hotkey in Raycast Settings → Extensions.
 
-The first run takes a second longer: each extension compiles its small helper with the C# compiler built into Windows, and Windows Security may scan it once.
+Showtime compiles its small helper on first run using the C# compiler built into Windows; Re-Edge compiles its native Rust helper during `npm run dev`.
 
 These work by moving other apps' windows, so an app that fights back can slip through. Each extension's README lists its limits.
 
