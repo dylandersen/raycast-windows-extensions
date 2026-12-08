@@ -3,6 +3,7 @@ node_modules/
 
 # Rust build output
 target/
+compiled_raycast_rust/
 
 # Raycast and build output
 dist/
