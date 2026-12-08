@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 
+# Rust build output
+target/
+
 # Raycast and build output
 dist/
 raycast-env.d.ts
